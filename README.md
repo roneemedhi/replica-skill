@@ -1,5 +1,13 @@
 # The Replica skill
 
+## About this fork
+
+This is a fork maintained by [Ronee Medhi](https://productbyronee.me) for reference and evaluation. It is kept here to follow upstream work on Claude skills for reverse-engineering, rebuilding and testing apps. All credit for the original project goes to its upstream authors, and the upstream documentation in this README is preserved as published.
+
+- Upstream repository: [https://github.com/Jakeschincariol/replica-skill](https://github.com/Jakeschincariol/replica-skill)
+- Portfolio: [productbyronee.me](https://productbyronee.me)
+- Licence: upstream MIT licence, see [LICENSE](LICENSE)
+
 Eleven Claude skills that clone any app. Free, MIT, no signup, no API key,
 nothing to connect.
 
